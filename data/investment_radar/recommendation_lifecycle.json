@@ -1858,13 +1858,57 @@
       "observed_on": "2026-11-27",
       "return_pct": -14.01,
       "source": "external_master"
+    },
+    {
+      "code": "603986",
+      "detail": "相对首次推荐已下跌 46.2%，触发止损复查",
+      "event_id": "a5673d1d0b63cc342ef8b41539a8c3d29c37bbe8",
+      "event_type": "stop_loss",
+      "market": "cn",
+      "name": "兆易创新",
+      "observed_on": "2026-12-02",
+      "return_pct": -46.18,
+      "source": "external_master"
+    },
+    {
+      "code": "002001",
+      "detail": "相对首次推荐已下跌 16.6%，触发止损复查",
+      "event_id": "544b8be7aa7866fb409cf5132b27e3071f68173d",
+      "event_type": "stop_loss",
+      "market": "cn",
+      "name": "新和成",
+      "observed_on": "2026-12-02",
+      "return_pct": -16.64,
+      "source": "external_master"
+    },
+    {
+      "code": "601899",
+      "detail": "相对首次推荐已下跌 23.0%，触发止损复查",
+      "event_id": "17ddd21001fb8c81e1ae372af1cb87a833bb4610",
+      "event_type": "stop_loss",
+      "market": "cn",
+      "name": "紫金矿业",
+      "observed_on": "2026-12-02",
+      "return_pct": -23.01,
+      "source": "external_master"
+    },
+    {
+      "code": "GOOGL",
+      "detail": "",
+      "event_id": "038d17a4461a98d30fc5098d54614a74bf771d97",
+      "event_type": "active",
+      "market": "us",
+      "name": "Alphabet",
+      "observed_on": "2026-12-02",
+      "return_pct": -6.18,
+      "source": "external_master"
     }
   ],
   "recommendations": [
     {
-      "alert": "相对首次推荐已下跌 15.8%，触发止损复查",
+      "alert": "相对首次推荐已下跌 16.6%，触发止损复查",
       "code": "002001",
-      "drawdown_from_peak_pct": -18.08,
+      "drawdown_from_peak_pct": -18.93,
       "entry_price": 29.75,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -1872,8 +1916,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|002001",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 25.06,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 24.8,
       "market": "cn",
       "name": "新和成",
       "observations": [
@@ -2216,29 +2260,34 @@
           "observed_on": "2026-11-29",
           "price": 25.06,
           "return_pct": -15.76
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 24.8,
+          "return_pct": -16.64
         }
       ],
       "peak_price": 30.59,
       "reason": "跟踪对象：重阳投资、长期价值派",
-      "return_pct": -15.76,
+      "return_pct": -16.64,
       "score": 76.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "stop_loss",
-      "trough_price": 24.81
+      "trough_price": 24.8
     },
     {
-      "alert": "相对首次推荐已下跌 11.6%，触发止损复查",
+      "alert": "相对首次推荐已下跌 23.0%，触发止损复查",
       "code": "601899",
-      "drawdown_from_peak_pct": -19.8,
+      "drawdown_from_peak_pct": -30.17,
       "entry_price": 31.51,
       "first_recommended_on": "2026-07-26",
       "investors": [
         "高毅资产/邓晓峰"
       ],
       "key": "external_master|cn|601899",
-      "last_seen_on": "2026-11-11",
-      "latest_price": 27.86,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 24.26,
       "market": "cn",
       "name": "紫金矿业",
       "observations": [
@@ -2321,21 +2370,26 @@
           "observed_on": "2026-11-11",
           "price": 27.86,
           "return_pct": -11.58
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 24.26,
+          "return_pct": -23.01
         }
       ],
       "peak_price": 34.74,
       "reason": "跟踪对象：高毅资产/邓晓峰",
-      "return_pct": -11.58,
+      "return_pct": -23.01,
       "score": 68.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "stop_loss",
-      "trough_price": 27.86
+      "trough_price": 24.26
     },
     {
-      "alert": "相对首次推荐已下跌 52.4%，触发止损复查",
+      "alert": "相对首次推荐已下跌 46.2%，触发止损复查",
       "code": "603986",
-      "drawdown_from_peak_pct": -52.44,
+      "drawdown_from_peak_pct": -46.18,
       "entry_price": 457.0,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -2343,8 +2397,8 @@
         "长期成长派"
       ],
       "key": "external_master|cn|603986",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 217.34,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 245.95,
       "market": "cn",
       "name": "兆易创新",
       "observations": [
@@ -2692,388 +2746,21 @@
           "observed_on": "2026-11-29",
           "price": 217.34,
           "return_pct": -52.44
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 245.95,
+          "return_pct": -46.18
         }
       ],
       "peak_price": 457.0,
       "reason": "跟踪对象：高毅资产、长期成长派",
-      "return_pct": -52.44,
-      "score": 76.0,
+      "return_pct": -46.18,
+      "score": 77.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "stop_loss",
       "trough_price": 198.28
-    },
-    {
-      "alert": "相对首次推荐已下跌 14.0%，触发止损复查",
-      "code": "GOOGL",
-      "drawdown_from_peak_pct": -27.19,
-      "entry_price": 319.74,
-      "first_recommended_on": "2026-07-26",
-      "investors": [
-        "段永平",
-        "景林资产",
-        "高瓴/HHLR"
-      ],
-      "key": "external_master|us|GOOGL",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 274.96,
-      "market": "us",
-      "name": "Alphabet",
-      "observations": [
-        {
-          "observed_on": "2026-07-26",
-          "price": 319.74,
-          "return_pct": 0.0
-        },
-        {
-          "observed_on": "2026-07-27",
-          "price": 319.74,
-          "return_pct": 0.0
-        },
-        {
-          "observed_on": "2026-07-28",
-          "price": 332.8201,
-          "return_pct": 4.09
-        },
-        {
-          "observed_on": "2026-07-29",
-          "price": 336.71,
-          "return_pct": 5.31
-        },
-        {
-          "observed_on": "2026-07-30",
-          "price": 336.71,
-          "return_pct": 5.31
-        },
-        {
-          "observed_on": "2026-07-31",
-          "price": 333.66,
-          "return_pct": 4.35
-        },
-        {
-          "observed_on": "2026-08-01",
-          "price": 356.13,
-          "return_pct": 11.38
-        },
-        {
-          "observed_on": "2026-08-02",
-          "price": 356.13,
-          "return_pct": 11.38
-        },
-        {
-          "observed_on": "2026-08-03",
-          "price": 356.13,
-          "return_pct": 11.38
-        },
-        {
-          "observed_on": "2026-08-05",
-          "price": 377.65,
-          "return_pct": 18.11
-        },
-        {
-          "observed_on": "2026-08-07",
-          "price": 357.75,
-          "return_pct": 11.89
-        },
-        {
-          "observed_on": "2026-08-09",
-          "price": 354.3,
-          "return_pct": 10.81
-        },
-        {
-          "observed_on": "2026-08-11",
-          "price": 357.52,
-          "return_pct": 11.82
-        },
-        {
-          "observed_on": "2026-08-13",
-          "price": 343.54,
-          "return_pct": 7.44
-        },
-        {
-          "observed_on": "2026-08-15",
-          "price": 345.9,
-          "return_pct": 8.18
-        },
-        {
-          "observed_on": "2026-08-17",
-          "price": 345.9,
-          "return_pct": 8.18
-        },
-        {
-          "observed_on": "2026-08-19",
-          "price": 344.2,
-          "return_pct": 7.65
-        },
-        {
-          "observed_on": "2026-08-21",
-          "price": 340.67,
-          "return_pct": 6.55
-        },
-        {
-          "observed_on": "2026-08-23",
-          "price": 344.82,
-          "return_pct": 7.84
-        },
-        {
-          "observed_on": "2026-08-25",
-          "price": 348.06,
-          "return_pct": 8.86
-        },
-        {
-          "observed_on": "2026-08-27",
-          "price": 340.65,
-          "return_pct": 6.54
-        },
-        {
-          "observed_on": "2026-08-29",
-          "price": 346.59,
-          "return_pct": 8.4
-        },
-        {
-          "observed_on": "2026-08-31",
-          "price": 338.29,
-          "return_pct": 5.8
-        },
-        {
-          "observed_on": "2026-09-01",
-          "price": 336.635,
-          "return_pct": 5.28
-        },
-        {
-          "observed_on": "2026-09-03",
-          "price": 342.142,
-          "return_pct": 7.01
-        },
-        {
-          "observed_on": "2026-09-05",
-          "price": 338.46,
-          "return_pct": 5.85
-        },
-        {
-          "observed_on": "2026-09-07",
-          "price": 338.46,
-          "return_pct": 5.85
-        },
-        {
-          "observed_on": "2026-09-09",
-          "price": 330.2353,
-          "return_pct": 3.28
-        },
-        {
-          "observed_on": "2026-09-11",
-          "price": 339.14,
-          "return_pct": 6.07
-        },
-        {
-          "observed_on": "2026-09-13",
-          "price": 338.5,
-          "return_pct": 5.87
-        },
-        {
-          "observed_on": "2026-09-15",
-          "price": 344.245,
-          "return_pct": 7.66
-        },
-        {
-          "observed_on": "2026-09-17",
-          "price": 347.8,
-          "return_pct": 8.78
-        },
-        {
-          "observed_on": "2026-09-19",
-          "price": 349.54,
-          "return_pct": 9.32
-        },
-        {
-          "observed_on": "2026-09-21",
-          "price": 356.635,
-          "return_pct": 11.54
-        },
-        {
-          "observed_on": "2026-09-23",
-          "price": 341.9695,
-          "return_pct": 6.95
-        },
-        {
-          "observed_on": "2026-09-25",
-          "price": 343.42,
-          "return_pct": 7.41
-        },
-        {
-          "observed_on": "2026-09-27",
-          "price": 343.92,
-          "return_pct": 7.56
-        },
-        {
-          "observed_on": "2026-09-29",
-          "price": 339.625,
-          "return_pct": 6.22
-        },
-        {
-          "observed_on": "2026-10-01",
-          "price": 336.7452,
-          "return_pct": 5.32
-        },
-        {
-          "observed_on": "2026-10-03",
-          "price": 343.5,
-          "return_pct": 7.43
-        },
-        {
-          "observed_on": "2026-10-05",
-          "price": 347.45,
-          "return_pct": 8.67
-        },
-        {
-          "observed_on": "2026-10-07",
-          "price": 346.58,
-          "return_pct": 8.39
-        },
-        {
-          "observed_on": "2026-10-09",
-          "price": 354.41,
-          "return_pct": 10.84
-        },
-        {
-          "observed_on": "2026-10-11",
-          "price": 351.66,
-          "return_pct": 9.98
-        },
-        {
-          "observed_on": "2026-10-13",
-          "price": 354.65,
-          "return_pct": 10.92
-        },
-        {
-          "observed_on": "2026-10-15",
-          "price": 348.92,
-          "return_pct": 9.13
-        },
-        {
-          "observed_on": "2026-10-17",
-          "price": 340.59,
-          "return_pct": 6.52
-        },
-        {
-          "observed_on": "2026-10-19",
-          "price": 345.04,
-          "return_pct": 7.91
-        },
-        {
-          "observed_on": "2026-10-21",
-          "price": 332.07,
-          "return_pct": 3.86
-        },
-        {
-          "observed_on": "2026-10-23",
-          "price": 323.59,
-          "return_pct": 1.2
-        },
-        {
-          "observed_on": "2026-10-25",
-          "price": 320.21,
-          "return_pct": 0.15
-        },
-        {
-          "observed_on": "2026-10-27",
-          "price": 320.25,
-          "return_pct": 0.16
-        },
-        {
-          "observed_on": "2026-10-29",
-          "price": 285.19,
-          "return_pct": -10.81
-        },
-        {
-          "observed_on": "2026-10-31",
-          "price": 279.84,
-          "return_pct": -12.48
-        },
-        {
-          "observed_on": "2026-11-01",
-          "price": 279.84,
-          "return_pct": -12.48
-        },
-        {
-          "observed_on": "2026-11-03",
-          "price": 280.47,
-          "return_pct": -12.28
-        },
-        {
-          "observed_on": "2026-11-05",
-          "price": 283.48,
-          "return_pct": -11.34
-        },
-        {
-          "observed_on": "2026-11-07",
-          "price": 284.78,
-          "return_pct": -10.93
-        },
-        {
-          "observed_on": "2026-11-09",
-          "price": 289.33,
-          "return_pct": -9.51
-        },
-        {
-          "observed_on": "2026-11-11",
-          "price": 293.98,
-          "return_pct": -8.06
-        },
-        {
-          "observed_on": "2026-11-13",
-          "price": 295.3887,
-          "return_pct": -7.62
-        },
-        {
-          "observed_on": "2026-11-15",
-          "price": 295.77,
-          "return_pct": -7.5
-        },
-        {
-          "observed_on": "2026-11-17",
-          "price": 281.53,
-          "return_pct": -11.95
-        },
-        {
-          "observed_on": "2026-11-19",
-          "price": 279.165,
-          "return_pct": -12.69
-        },
-        {
-          "observed_on": "2026-11-21",
-          "price": 265.29,
-          "return_pct": -17.03
-        },
-        {
-          "observed_on": "2026-11-23",
-          "price": 282.1,
-          "return_pct": -11.77
-        },
-        {
-          "observed_on": "2026-11-25",
-          "price": 271.745,
-          "return_pct": -15.01
-        },
-        {
-          "observed_on": "2026-11-27",
-          "price": 274.96,
-          "return_pct": -14.01
-        },
-        {
-          "observed_on": "2026-11-29",
-          "price": 274.96,
-          "return_pct": -14.01
-        }
-      ],
-      "peak_price": 377.65,
-      "reason": "跟踪对象：段永平、景林资产、高瓴/HHLR",
-      "return_pct": -14.01,
-      "score": 85.0,
-      "source": "external_master",
-      "source_label": "外部大师雷达",
-      "status": "stop_loss",
-      "trough_price": 265.29
     },
     {
       "alert": "相对首次推荐已下跌 9.1%，触发止损复查",
@@ -3109,7 +2796,7 @@
       "trough_price": 18.61
     },
     {
-      "alert": "已连续 24 日未再次推荐或复核，建议人工复查",
+      "alert": "已连续 27 日未再次推荐或复核，建议人工复查",
       "code": "600519",
       "drawdown_from_peak_pct": 0.0,
       "entry_price": 1263.0,
@@ -3205,7 +2892,7 @@
     {
       "alert": "",
       "code": "000333",
-      "drawdown_from_peak_pct": -2.13,
+      "drawdown_from_peak_pct": -3.4,
       "entry_price": 84.5,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -3213,8 +2900,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|000333",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 92.99,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 91.78,
       "market": "cn",
       "name": "美的集团",
       "observations": [
@@ -3562,12 +3249,17 @@
           "observed_on": "2026-11-29",
           "price": 92.99,
           "return_pct": 10.05
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 91.78,
+          "return_pct": 8.62
         }
       ],
       "peak_price": 95.01,
       "reason": "跟踪对象：高毅资产/邓晓峰、长期价值派",
-      "return_pct": 10.05,
-      "score": 84.75,
+      "return_pct": 8.62,
+      "score": 76.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "active",
@@ -3576,7 +3268,7 @@
     {
       "alert": "",
       "code": "000513",
-      "drawdown_from_peak_pct": -10.27,
+      "drawdown_from_peak_pct": -10.97,
       "entry_price": 29.96,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -3584,8 +3276,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|000513",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 29.52,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 29.29,
       "market": "cn",
       "name": "丽珠集团",
       "observations": [
@@ -3933,11 +3625,16 @@
           "observed_on": "2026-11-29",
           "price": 29.52,
           "return_pct": -1.47
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 29.29,
+          "return_pct": -2.24
         }
       ],
       "peak_price": 32.9,
       "reason": "跟踪对象：高瓴/HHLR、长期价值派",
-      "return_pct": -1.47,
+      "return_pct": -2.24,
       "score": 76.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -4242,7 +3939,7 @@
     {
       "alert": "",
       "code": "AAPL",
-      "drawdown_from_peak_pct": 0.0,
+      "drawdown_from_peak_pct": -2.05,
       "entry_price": 333.02,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -4250,8 +3947,8 @@
         "段永平"
       ],
       "key": "external_master|us|AAPL",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 358.54,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 351.19,
       "market": "us",
       "name": "Apple",
       "observations": [
@@ -4599,12 +4296,17 @@
           "observed_on": "2026-11-29",
           "price": 358.54,
           "return_pct": 7.66
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 351.19,
+          "return_pct": 5.46
         }
       ],
       "peak_price": 358.54,
       "reason": "跟踪对象：巴菲特/伯克希尔、段永平",
-      "return_pct": 7.66,
-      "score": 76.0,
+      "return_pct": 5.46,
+      "score": 84.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "active",
@@ -4613,15 +4315,15 @@
     {
       "alert": "",
       "code": "AXP",
-      "drawdown_from_peak_pct": -8.74,
+      "drawdown_from_peak_pct": -9.29,
       "entry_price": 326.17,
       "first_recommended_on": "2026-07-26",
       "investors": [
         "巴菲特/伯克希尔"
       ],
       "key": "external_master|us|AXP",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 316.4,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 314.51,
       "market": "us",
       "name": "American Express",
       "observations": [
@@ -4969,12 +4671,17 @@
           "observed_on": "2026-11-29",
           "price": 316.4,
           "return_pct": -3.0
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 314.51,
+          "return_pct": -3.57
         }
       ],
       "peak_price": 346.71,
       "reason": "跟踪对象：巴菲特/伯克希尔",
-      "return_pct": -3.0,
-      "score": 67.0,
+      "return_pct": -3.57,
+      "score": 68.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "active",
@@ -4982,16 +4689,393 @@
     },
     {
       "alert": "",
+      "code": "GOOGL",
+      "drawdown_from_peak_pct": -20.57,
+      "entry_price": 319.74,
+      "first_recommended_on": "2026-07-26",
+      "investors": [
+        "段永平",
+        "景林资产",
+        "高瓴/HHLR"
+      ],
+      "key": "external_master|us|GOOGL",
+      "last_seen_on": "2026-12-02",
+      "latest_price": 299.98,
+      "market": "us",
+      "name": "Alphabet",
+      "observations": [
+        {
+          "observed_on": "2026-07-26",
+          "price": 319.74,
+          "return_pct": 0.0
+        },
+        {
+          "observed_on": "2026-07-27",
+          "price": 319.74,
+          "return_pct": 0.0
+        },
+        {
+          "observed_on": "2026-07-28",
+          "price": 332.8201,
+          "return_pct": 4.09
+        },
+        {
+          "observed_on": "2026-07-29",
+          "price": 336.71,
+          "return_pct": 5.31
+        },
+        {
+          "observed_on": "2026-07-30",
+          "price": 336.71,
+          "return_pct": 5.31
+        },
+        {
+          "observed_on": "2026-07-31",
+          "price": 333.66,
+          "return_pct": 4.35
+        },
+        {
+          "observed_on": "2026-08-01",
+          "price": 356.13,
+          "return_pct": 11.38
+        },
+        {
+          "observed_on": "2026-08-02",
+          "price": 356.13,
+          "return_pct": 11.38
+        },
+        {
+          "observed_on": "2026-08-03",
+          "price": 356.13,
+          "return_pct": 11.38
+        },
+        {
+          "observed_on": "2026-08-05",
+          "price": 377.65,
+          "return_pct": 18.11
+        },
+        {
+          "observed_on": "2026-08-07",
+          "price": 357.75,
+          "return_pct": 11.89
+        },
+        {
+          "observed_on": "2026-08-09",
+          "price": 354.3,
+          "return_pct": 10.81
+        },
+        {
+          "observed_on": "2026-08-11",
+          "price": 357.52,
+          "return_pct": 11.82
+        },
+        {
+          "observed_on": "2026-08-13",
+          "price": 343.54,
+          "return_pct": 7.44
+        },
+        {
+          "observed_on": "2026-08-15",
+          "price": 345.9,
+          "return_pct": 8.18
+        },
+        {
+          "observed_on": "2026-08-17",
+          "price": 345.9,
+          "return_pct": 8.18
+        },
+        {
+          "observed_on": "2026-08-19",
+          "price": 344.2,
+          "return_pct": 7.65
+        },
+        {
+          "observed_on": "2026-08-21",
+          "price": 340.67,
+          "return_pct": 6.55
+        },
+        {
+          "observed_on": "2026-08-23",
+          "price": 344.82,
+          "return_pct": 7.84
+        },
+        {
+          "observed_on": "2026-08-25",
+          "price": 348.06,
+          "return_pct": 8.86
+        },
+        {
+          "observed_on": "2026-08-27",
+          "price": 340.65,
+          "return_pct": 6.54
+        },
+        {
+          "observed_on": "2026-08-29",
+          "price": 346.59,
+          "return_pct": 8.4
+        },
+        {
+          "observed_on": "2026-08-31",
+          "price": 338.29,
+          "return_pct": 5.8
+        },
+        {
+          "observed_on": "2026-09-01",
+          "price": 336.635,
+          "return_pct": 5.28
+        },
+        {
+          "observed_on": "2026-09-03",
+          "price": 342.142,
+          "return_pct": 7.01
+        },
+        {
+          "observed_on": "2026-09-05",
+          "price": 338.46,
+          "return_pct": 5.85
+        },
+        {
+          "observed_on": "2026-09-07",
+          "price": 338.46,
+          "return_pct": 5.85
+        },
+        {
+          "observed_on": "2026-09-09",
+          "price": 330.2353,
+          "return_pct": 3.28
+        },
+        {
+          "observed_on": "2026-09-11",
+          "price": 339.14,
+          "return_pct": 6.07
+        },
+        {
+          "observed_on": "2026-09-13",
+          "price": 338.5,
+          "return_pct": 5.87
+        },
+        {
+          "observed_on": "2026-09-15",
+          "price": 344.245,
+          "return_pct": 7.66
+        },
+        {
+          "observed_on": "2026-09-17",
+          "price": 347.8,
+          "return_pct": 8.78
+        },
+        {
+          "observed_on": "2026-09-19",
+          "price": 349.54,
+          "return_pct": 9.32
+        },
+        {
+          "observed_on": "2026-09-21",
+          "price": 356.635,
+          "return_pct": 11.54
+        },
+        {
+          "observed_on": "2026-09-23",
+          "price": 341.9695,
+          "return_pct": 6.95
+        },
+        {
+          "observed_on": "2026-09-25",
+          "price": 343.42,
+          "return_pct": 7.41
+        },
+        {
+          "observed_on": "2026-09-27",
+          "price": 343.92,
+          "return_pct": 7.56
+        },
+        {
+          "observed_on": "2026-09-29",
+          "price": 339.625,
+          "return_pct": 6.22
+        },
+        {
+          "observed_on": "2026-10-01",
+          "price": 336.7452,
+          "return_pct": 5.32
+        },
+        {
+          "observed_on": "2026-10-03",
+          "price": 343.5,
+          "return_pct": 7.43
+        },
+        {
+          "observed_on": "2026-10-05",
+          "price": 347.45,
+          "return_pct": 8.67
+        },
+        {
+          "observed_on": "2026-10-07",
+          "price": 346.58,
+          "return_pct": 8.39
+        },
+        {
+          "observed_on": "2026-10-09",
+          "price": 354.41,
+          "return_pct": 10.84
+        },
+        {
+          "observed_on": "2026-10-11",
+          "price": 351.66,
+          "return_pct": 9.98
+        },
+        {
+          "observed_on": "2026-10-13",
+          "price": 354.65,
+          "return_pct": 10.92
+        },
+        {
+          "observed_on": "2026-10-15",
+          "price": 348.92,
+          "return_pct": 9.13
+        },
+        {
+          "observed_on": "2026-10-17",
+          "price": 340.59,
+          "return_pct": 6.52
+        },
+        {
+          "observed_on": "2026-10-19",
+          "price": 345.04,
+          "return_pct": 7.91
+        },
+        {
+          "observed_on": "2026-10-21",
+          "price": 332.07,
+          "return_pct": 3.86
+        },
+        {
+          "observed_on": "2026-10-23",
+          "price": 323.59,
+          "return_pct": 1.2
+        },
+        {
+          "observed_on": "2026-10-25",
+          "price": 320.21,
+          "return_pct": 0.15
+        },
+        {
+          "observed_on": "2026-10-27",
+          "price": 320.25,
+          "return_pct": 0.16
+        },
+        {
+          "observed_on": "2026-10-29",
+          "price": 285.19,
+          "return_pct": -10.81
+        },
+        {
+          "observed_on": "2026-10-31",
+          "price": 279.84,
+          "return_pct": -12.48
+        },
+        {
+          "observed_on": "2026-11-01",
+          "price": 279.84,
+          "return_pct": -12.48
+        },
+        {
+          "observed_on": "2026-11-03",
+          "price": 280.47,
+          "return_pct": -12.28
+        },
+        {
+          "observed_on": "2026-11-05",
+          "price": 283.48,
+          "return_pct": -11.34
+        },
+        {
+          "observed_on": "2026-11-07",
+          "price": 284.78,
+          "return_pct": -10.93
+        },
+        {
+          "observed_on": "2026-11-09",
+          "price": 289.33,
+          "return_pct": -9.51
+        },
+        {
+          "observed_on": "2026-11-11",
+          "price": 293.98,
+          "return_pct": -8.06
+        },
+        {
+          "observed_on": "2026-11-13",
+          "price": 295.3887,
+          "return_pct": -7.62
+        },
+        {
+          "observed_on": "2026-11-15",
+          "price": 295.77,
+          "return_pct": -7.5
+        },
+        {
+          "observed_on": "2026-11-17",
+          "price": 281.53,
+          "return_pct": -11.95
+        },
+        {
+          "observed_on": "2026-11-19",
+          "price": 279.165,
+          "return_pct": -12.69
+        },
+        {
+          "observed_on": "2026-11-21",
+          "price": 265.29,
+          "return_pct": -17.03
+        },
+        {
+          "observed_on": "2026-11-23",
+          "price": 282.1,
+          "return_pct": -11.77
+        },
+        {
+          "observed_on": "2026-11-25",
+          "price": 271.745,
+          "return_pct": -15.01
+        },
+        {
+          "observed_on": "2026-11-27",
+          "price": 274.96,
+          "return_pct": -14.01
+        },
+        {
+          "observed_on": "2026-11-29",
+          "price": 274.96,
+          "return_pct": -14.01
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 299.98,
+          "return_pct": -6.18
+        }
+      ],
+      "peak_price": 377.65,
+      "reason": "跟踪对象：段永平、景林资产、高瓴/HHLR",
+      "return_pct": -6.18,
+      "score": 86.75,
+      "source": "external_master",
+      "source_label": "外部大师雷达",
+      "status": "active",
+      "trough_price": 265.29
+    },
+    {
+      "alert": "",
       "code": "OXY",
-      "drawdown_from_peak_pct": -15.58,
+      "drawdown_from_peak_pct": -12.95,
       "entry_price": 57.3,
       "first_recommended_on": "2026-07-26",
       "investors": [
         "巴菲特/伯克希尔"
       ],
       "key": "external_master|us|OXY",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 54.17,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 55.86,
       "market": "us",
       "name": "Occidental Petroleum",
       "observations": [
@@ -5339,12 +5423,17 @@
           "observed_on": "2026-11-29",
           "price": 54.17,
           "return_pct": -5.46
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 55.86,
+          "return_pct": -2.51
         }
       ],
       "peak_price": 64.17,
       "reason": "跟踪对象：巴菲特/伯克希尔",
-      "return_pct": -5.46,
-      "score": 85.0,
+      "return_pct": -2.51,
+      "score": 86.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "active",
@@ -5353,7 +5442,7 @@
     {
       "alert": "",
       "code": "PDD",
-      "drawdown_from_peak_pct": -4.91,
+      "drawdown_from_peak_pct": -4.62,
       "entry_price": 82.66,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -5361,8 +5450,8 @@
         "景林资产"
       ],
       "key": "external_master|us|PDD",
-      "last_seen_on": "2026-11-29",
-      "latest_price": 88.43,
+      "last_seen_on": "2026-12-02",
+      "latest_price": 88.7,
       "market": "us",
       "name": "PDD Holdings",
       "observations": [
@@ -5710,11 +5799,16 @@
           "observed_on": "2026-11-29",
           "price": 88.43,
           "return_pct": 6.98
+        },
+        {
+          "observed_on": "2026-12-02",
+          "price": 88.7,
+          "return_pct": 7.31
         }
       ],
       "peak_price": 93.0,
       "reason": "跟踪对象：段永平、景林资产",
-      "return_pct": 6.98,
+      "return_pct": 7.31,
       "score": 90.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -5723,5 +5817,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:42:29+00:00"
+  "updated_at": "2026-12-02T07:36:57+00:00"
 }
