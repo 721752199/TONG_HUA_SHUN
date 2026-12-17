@@ -2188,13 +2188,68 @@
       "observed_on": "2026-12-16",
       "return_pct": -11.22,
       "source": "external_master"
+    },
+    {
+      "code": "002001",
+      "detail": "相对首次推荐已下跌 15.4%，触发止损复查",
+      "event_id": "868ace453f21e8857f4fc916bd8e5d19e9e3707c",
+      "event_type": "stop_loss",
+      "market": "cn",
+      "name": "新和成",
+      "observed_on": "2026-12-17",
+      "return_pct": -15.43,
+      "source": "external_master"
+    },
+    {
+      "code": "603986",
+      "detail": "相对首次推荐已下跌 50.3%，触发止损复查",
+      "event_id": "d2713a6cdde0ecd4b52b7777d23eb210a08aa632",
+      "event_type": "stop_loss",
+      "market": "cn",
+      "name": "兆易创新",
+      "observed_on": "2026-12-17",
+      "return_pct": -50.34,
+      "source": "external_master"
+    },
+    {
+      "code": "GOOGL",
+      "detail": "相对首次推荐已下跌 13.0%，触发止损复查",
+      "event_id": "3278db89e53d14165b9e48ac19277c7333b24fee",
+      "event_type": "stop_loss",
+      "market": "us",
+      "name": "Alphabet",
+      "observed_on": "2026-12-17",
+      "return_pct": -12.97,
+      "source": "external_master"
+    },
+    {
+      "code": "OXY",
+      "detail": "相对首次推荐已下跌 14.2%，触发止损复查",
+      "event_id": "d3cd2c6bf752f78e4f0e88b2590efad9b44f9074",
+      "event_type": "stop_loss",
+      "market": "us",
+      "name": "Occidental Petroleum",
+      "observed_on": "2026-12-17",
+      "return_pct": -14.22,
+      "source": "external_master"
+    },
+    {
+      "code": "AXP",
+      "detail": "相对首次推荐已下跌 8.9%，触发止损复查",
+      "event_id": "752657e6fbba4b21441e04b913c42b811da80f8d",
+      "event_type": "stop_loss",
+      "market": "us",
+      "name": "American Express",
+      "observed_on": "2026-12-17",
+      "return_pct": -8.88,
+      "source": "external_master"
     }
   ],
   "recommendations": [
     {
-      "alert": "相对首次推荐已下跌 14.3%，触发止损复查",
+      "alert": "相对首次推荐已下跌 15.4%，触发止损复查",
       "code": "002001",
-      "drawdown_from_peak_pct": -16.67,
+      "drawdown_from_peak_pct": -17.75,
       "entry_price": 29.75,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -2202,8 +2257,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|002001",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 25.49,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 25.16,
       "market": "cn",
       "name": "新和成",
       "observations": [
@@ -2586,11 +2641,16 @@
           "observed_on": "2026-12-16",
           "price": 25.49,
           "return_pct": -14.32
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 25.16,
+          "return_pct": -15.43
         }
       ],
       "peak_price": 30.59,
       "reason": "跟踪对象：重阳投资、长期价值派",
-      "return_pct": -14.32,
+      "return_pct": -15.43,
       "score": 84.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -2733,9 +2793,9 @@
       "trough_price": 24.05
     },
     {
-      "alert": "相对首次推荐已下跌 51.0%，触发止损复查",
+      "alert": "相对首次推荐已下跌 50.3%，触发止损复查",
       "code": "603986",
-      "drawdown_from_peak_pct": -51.03,
+      "drawdown_from_peak_pct": -50.34,
       "entry_price": 457.0,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -2743,8 +2803,8 @@
         "长期成长派"
       ],
       "key": "external_master|cn|603986",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 223.81,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 226.95,
       "market": "cn",
       "name": "兆易创新",
       "observations": [
@@ -3132,11 +3192,16 @@
           "observed_on": "2026-12-16",
           "price": 223.81,
           "return_pct": -51.03
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 226.95,
+          "return_pct": -50.34
         }
       ],
       "peak_price": 457.0,
       "reason": "跟踪对象：高毅资产、长期成长派",
-      "return_pct": -51.03,
+      "return_pct": -50.34,
       "score": 76.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -3144,17 +3209,17 @@
       "trough_price": 198.28
     },
     {
-      "alert": "相对首次推荐已下跌 11.2%，触发止损复查",
+      "alert": "相对首次推荐已下跌 8.9%，触发止损复查",
       "code": "AXP",
-      "drawdown_from_peak_pct": -16.47,
+      "drawdown_from_peak_pct": -14.28,
       "entry_price": 326.17,
       "first_recommended_on": "2026-07-26",
       "investors": [
         "巴菲特/伯克希尔"
       ],
       "key": "external_master|us|AXP",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 289.59,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 297.195,
       "market": "us",
       "name": "American Express",
       "observations": [
@@ -3542,11 +3607,16 @@
           "observed_on": "2026-12-16",
           "price": 289.59,
           "return_pct": -11.22
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 297.195,
+          "return_pct": -8.88
         }
       ],
       "peak_price": 346.71,
       "reason": "跟踪对象：巴菲特/伯克希尔",
-      "return_pct": -11.22,
+      "return_pct": -8.88,
       "score": 67.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -3554,9 +3624,9 @@
       "trough_price": 289.59
     },
     {
-      "alert": "相对首次推荐已下跌 17.9%，触发止损复查",
+      "alert": "相对首次推荐已下跌 13.0%，触发止损复查",
       "code": "GOOGL",
-      "drawdown_from_peak_pct": -30.47,
+      "drawdown_from_peak_pct": -26.32,
       "entry_price": 319.74,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -3565,8 +3635,8 @@
         "高瓴/HHLR"
       ],
       "key": "external_master|us|GOOGL",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 262.57,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 278.26,
       "market": "us",
       "name": "Alphabet",
       "observations": [
@@ -3954,11 +4024,16 @@
           "observed_on": "2026-12-16",
           "price": 262.57,
           "return_pct": -17.88
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 278.26,
+          "return_pct": -12.97
         }
       ],
       "peak_price": 377.65,
       "reason": "跟踪对象：段永平、景林资产、高瓴/HHLR",
-      "return_pct": -17.88,
+      "return_pct": -12.97,
       "score": 85.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -3966,17 +4041,17 @@
       "trough_price": 262.57
     },
     {
-      "alert": "相对首次推荐已下跌 16.5%，触发止损复查",
+      "alert": "相对首次推荐已下跌 14.2%，触发止损复查",
       "code": "OXY",
-      "drawdown_from_peak_pct": -25.43,
+      "drawdown_from_peak_pct": -23.41,
       "entry_price": 57.3,
       "first_recommended_on": "2026-07-26",
       "investors": [
         "巴菲特/伯克希尔"
       ],
       "key": "external_master|us|OXY",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 47.85,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 49.15,
       "market": "us",
       "name": "Occidental Petroleum",
       "observations": [
@@ -4364,11 +4439,16 @@
           "observed_on": "2026-12-16",
           "price": 47.85,
           "return_pct": -16.49
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 49.15,
+          "return_pct": -14.22
         }
       ],
       "peak_price": 64.17,
       "reason": "跟踪对象：巴菲特/伯克希尔",
-      "return_pct": -16.49,
+      "return_pct": -14.22,
       "score": 85.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -4505,7 +4585,7 @@
     {
       "alert": "",
       "code": "000333",
-      "drawdown_from_peak_pct": -2.12,
+      "drawdown_from_peak_pct": -2.61,
       "entry_price": 84.5,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -4513,8 +4593,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|000333",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 93.0,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 92.53,
       "market": "cn",
       "name": "美的集团",
       "observations": [
@@ -4902,12 +4982,17 @@
           "observed_on": "2026-12-16",
           "price": 93.0,
           "return_pct": 10.06
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 92.53,
+          "return_pct": 9.5
         }
       ],
       "peak_price": 95.01,
       "reason": "跟踪对象：高毅资产/邓晓峰、长期价值派",
-      "return_pct": 10.06,
-      "score": 77.75,
+      "return_pct": 9.5,
+      "score": 84.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
       "status": "active",
@@ -4916,7 +5001,7 @@
     {
       "alert": "",
       "code": "000513",
-      "drawdown_from_peak_pct": -8.45,
+      "drawdown_from_peak_pct": -10.27,
       "entry_price": 29.96,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -4924,8 +5009,8 @@
         "长期价值派"
       ],
       "key": "external_master|cn|000513",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 30.12,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 29.52,
       "market": "cn",
       "name": "丽珠集团",
       "observations": [
@@ -5313,11 +5398,16 @@
           "observed_on": "2026-12-16",
           "price": 30.12,
           "return_pct": 0.53
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 29.52,
+          "return_pct": -1.47
         }
       ],
       "peak_price": 32.9,
       "reason": "跟踪对象：高瓴/HHLR、长期价值派",
-      "return_pct": 0.53,
+      "return_pct": -1.47,
       "score": 84.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -5327,15 +5417,15 @@
     {
       "alert": "",
       "code": "002415",
-      "drawdown_from_peak_pct": -6.66,
+      "drawdown_from_peak_pct": -7.6,
       "entry_price": 35.74,
       "first_recommended_on": "2026-07-29",
       "investors": [
         "高毅资产/冯柳"
       ],
       "key": "external_master|cn|002415",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 35.88,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 35.52,
       "market": "cn",
       "name": "海康威视",
       "observations": [
@@ -5618,11 +5708,16 @@
           "observed_on": "2026-12-16",
           "price": 35.88,
           "return_pct": 0.39
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 35.52,
+          "return_pct": -0.62
         }
       ],
       "peak_price": 38.44,
       "reason": "跟踪对象：高毅资产/冯柳",
-      "return_pct": 0.39,
+      "return_pct": -0.62,
       "score": 75.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -5632,7 +5727,7 @@
     {
       "alert": "",
       "code": "AAPL",
-      "drawdown_from_peak_pct": -8.61,
+      "drawdown_from_peak_pct": -8.47,
       "entry_price": 333.02,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -5640,8 +5735,8 @@
         "段永平"
       ],
       "key": "external_master|us|AAPL",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 327.68,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 328.18,
       "market": "us",
       "name": "Apple",
       "observations": [
@@ -6029,11 +6124,16 @@
           "observed_on": "2026-12-16",
           "price": 327.68,
           "return_pct": -1.6
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 328.18,
+          "return_pct": -1.45
         }
       ],
       "peak_price": 358.54,
       "reason": "跟踪对象：巴菲特/伯克希尔、段永平",
-      "return_pct": -1.6,
+      "return_pct": -1.45,
       "score": 76.0,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -6043,7 +6143,7 @@
     {
       "alert": "",
       "code": "PDD",
-      "drawdown_from_peak_pct": -5.97,
+      "drawdown_from_peak_pct": -7.16,
       "entry_price": 82.66,
       "first_recommended_on": "2026-07-26",
       "investors": [
@@ -6051,8 +6151,8 @@
         "景林资产"
       ],
       "key": "external_master|us|PDD",
-      "last_seen_on": "2026-12-16",
-      "latest_price": 87.45,
+      "last_seen_on": "2026-12-17",
+      "latest_price": 86.34,
       "market": "us",
       "name": "PDD Holdings",
       "observations": [
@@ -6440,11 +6540,16 @@
           "observed_on": "2026-12-16",
           "price": 87.45,
           "return_pct": 5.79
+        },
+        {
+          "observed_on": "2026-12-17",
+          "price": 86.34,
+          "return_pct": 4.45
         }
       ],
       "peak_price": 93.0,
       "reason": "跟踪对象：段永平、景林资产",
-      "return_pct": 5.79,
+      "return_pct": 4.45,
       "score": 84.75,
       "source": "external_master",
       "source_label": "外部大师雷达",
@@ -6453,5 +6558,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T04:44:44+00:00"
+  "updated_at": "2026-12-17T16:19:49+00:00"
 }
